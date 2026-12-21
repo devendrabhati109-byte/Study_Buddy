@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+data/
+saved_quizzes.json
+saved_quizzes.imported.json
+__pycache__/
+*.pyc
+.env

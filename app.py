@@ -31,8 +31,8 @@ def get_secret(name, default=""):
 
 # Primary model first, then fallbacks that are tried automatically if it is
 # renamed, overloaded or rate limited. Edit this list or set GEMINI_MODEL.
-MODEL = get_secret("GEMINI_MODEL", "gemini-3.5-flash-lite")
-FALLBACK_MODELS = ["gemini-2.5-flash-lite", "gemini-2.5-flash"]
+MODEL = get_secret("GEMINI_MODEL", "gemini-3.5-flash")
+FALLBACK_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash"]
 MODELS = [MODEL] + [m for m in FALLBACK_MODELS if m != MODEL]
 
 # Data lives next to app.py by default. On hosting that wipes files on restart,
